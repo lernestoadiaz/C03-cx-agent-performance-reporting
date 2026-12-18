@@ -1,0 +1,6 @@
+# C03 environment (Python >= 3.12; tested on 3.15). Install: pip install -r requirements.txt
+duckdb>=2.0,<3        # staging, identity resolution, agent-day facts, KPI views
+numpy>=2.0,<3         # synthetic data generator (seeded RNG)
+pandas>=3.0,<4        # orchestration, published CSV and manifest
+pytest>=8,<10         # tests: uniqueness, identity, planted stories, reconciliation
+tzdata>=2024.1        # IANA time zones on Windows (zoneinfo)

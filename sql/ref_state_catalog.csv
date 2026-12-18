@@ -1,0 +1,10 @@
+state,is_logged,is_productive,description
+Available,true,true,Waiting for the next call
+On Call,true,true,Talking or holding with a customer
+After Call Work,true,true,Wrap-up after a call
+Digital,true,true,Working tickets (email and chat)
+Break,true,false,Scheduled break
+Lunch,true,false,Lunch
+Meeting,true,false,Team meeting or 1:1
+Training,true,false,Training
+Offline,false,false,Not logged in

@@ -1,0 +1,35 @@
+# Credentials and secrets — never commit (ESP-GIT-04)
+.env
+.env.*
+*.env
+*.pem
+*.key
+credentials*.json
+secrets*.json
+.clasprc.json
+
+# Large data: generated raw and processed files stay local (ESP-DATOS-02)
+data/raw/
+data/processed/*
+!data/processed/.gitkeep
+
+# Environments and caches
+.venv*/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+
+# OS and editors
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/
+~$*
+
+# DuckDB database and spill files
+*.duckdb
+*.duckdb.wal
+.tmp/
