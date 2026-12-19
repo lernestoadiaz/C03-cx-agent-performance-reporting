@@ -1,2 +1,6 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+# Published table, data quality and manifest: LF in every checkout, so the manifest SHA-256 matches on Windows too (C03-E03)
+data/processed/agent_day.csv eol=lf
+data/processed/data_quality.csv eol=lf
+data/processed/manifest.json eol=lf
