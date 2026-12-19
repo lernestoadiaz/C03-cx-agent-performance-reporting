@@ -313,3 +313,57 @@ def test_total_kpis_match_manifest_and_differ_from_average_of_ratios(run):
         assert v == pytest.approx(total[k], abs=1e-6), k
     daily = _kpis(run.agent_day[MEASURES])["aht_sec"].mean()
     assert abs(daily - total["aht_sec"]) > 1, "P7: average of daily AHT is not the weighted AHT"
+
+
+# ---------------------------------------------------------------- planted stories recovered from the published table
+
+def _ratio(df: pd.DataFrame, num: str, den: str) -> float:
+    return df[num].sum() / df[den].sum()
+
+
+def test_planted_stories_recovered_from_published_table(run):
+    """P1, P4 and P5 seen from agent_day.csv alone (what Sheets, Looker and the analysis read), with the BQ3/BQ4
+    rules of spec §1.1. The generator's truth is used only to name the planted agents, never to measure them."""
+    ad = run.agent_day
+
+    # P1 (BQ2): team Delta's QA is clearly below the rest
+    delta, rest = ad[ad["team"] == "Delta"], ad[ad["team"] != "Delta"]
+    assert _ratio(rest, "qa_score_sum", "qa_evaluations") - _ratio(delta, "qa_score_sum", "qa_evaluations") >= 5, "P1"
+
+    # P5 (BQ3): voice agents with >= 200 calls and >= 4 evaluations; fast agents are faster and score lower
+    g = ad.groupby("employee_id")[MEASURES].sum()
+    g = g[(g["calls_handled"] >= 200) & (g["qa_evaluations"] >= 4)]
+    fast = {e for e, a in run.agents.items() if a.fast}
+    assert fast <= set(g.index), "P5: every fast agent is in the BQ3 population"
+    f, r = g[g.index.isin(fast)], g[~g.index.isin(fast)]
+    assert _ratio(f, "call_handle_sec", "calls_handled") <= 0.85 * _ratio(r, "call_handle_sec", "calls_handled"), "P5 AHT"
+    assert _ratio(f, "qa_score_sum", "qa_evaluations") < _ratio(r, "qa_score_sum", "qa_evaluations"), "P5 QA"
+    assert _ratio(f, "csat_satisfied", "csat_responses") < _ratio(r, "csat_satisfied", "csat_responses"), "P5 CSAT"
+    per_agent = pd.DataFrame({"aht": g["call_handle_sec"] / g["calls_handled"],
+                              "qa": g["qa_score_sum"] / g["qa_evaluations"]})
+    assert per_agent["aht"].corr(per_agent["qa"]) > 0, "P5: lower AHT goes with lower QA"
+
+    # P4 (BQ4): the cohort ramps up toward its peers: median CPH and sum/sum AHT of the other agents of the same
+    # team and skill in the same ISO week (CPH is not comparable across channels, D-C03-10, D-C03-17)
+    hire = run.day(C.PLANTED["p4_day"])
+    cohort = {e for e, a in run.agents.items() if a.in_roster and a.hire == hire}
+    assert len(cohort) == C.PLANTED["p4_size"]
+    peers = ["team", "skill", "week_start"]
+    w = ad.groupby(["employee_id", *peers])[MEASURES].sum().reset_index()
+    w = w[w["productive_sec"] > 0]
+    w["cph"] = w["contacts"] / (w["productive_sec"] / 3600)
+    w["aht"] = w["call_handle_sec"] / w["calls_handled"]
+    vet = w[~w["employee_id"].isin(cohort)]
+    team_cph = vet.groupby(peers)["cph"].median().rename("team_cph")
+    team_aht = vet.groupby(peers)[["call_handle_sec", "calls_handled"]].sum()
+    team_aht = (team_aht["call_handle_sec"] / team_aht["calls_handled"]).rename("team_aht")
+    c = w[w["employee_id"].isin(cohort)].join(team_cph, on=peers).join(team_aht, on=peers)
+    assert c["team_cph"].notna().all() and c["team_aht"].notna().all(), "P4: every cohort week has peers"
+    c["cph_rel"], c["aht_rel"] = c["cph"] / c["team_cph"], c["aht"] / c["team_aht"]
+    first_week, last_week = c["week_start"].min(), c["week_start"].max()
+    start, end = c[c["week_start"] == first_week], c[c["week_start"] == last_week]
+    assert start["cph_rel"].median() < 0.8 and start["aht_rel"].median() > 1.25, "P4: slow start"
+    assert end["cph_rel"].median() > start["cph_rel"].median() + 0.1, "P4: CPH catches up"
+    assert end["aht_rel"].median() < start["aht_rel"].median() - 0.2, "P4: AHT converges"
+    reached = c[(c["cph_rel"] >= 0.9) & (c["aht_rel"] <= 1.1)]["employee_id"].nunique()
+    assert reached >= 1, "P4: at least one new hire reaches the BQ4 threshold within the period"

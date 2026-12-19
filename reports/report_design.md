@@ -106,7 +106,7 @@ The seed rules also include one team-level rule and one agent-level rule with a 
 | 1. Overview | Head of Ops | Scorecards (CPH, AHT, CSAT %, QA); weekly trend by team; filters: site, team, date range | BQ1 |
 | 2. Target attainment | Head of Ops, TLs | From `scorecard_week`: table team × KPI with status; agents off target ≥ 2 consecutive weeks | BQ2 |
 | 3. Speed vs quality | Head of Ops | Scatter AHT vs QA and vs CSAT % per agent (minimum volume filter) | BQ3 |
-| 4. New hire ramp | Head of Ops | CPH and AHT by tenure week, cohort vs team median | BQ4 |
+| 4. New hire ramp | Head of Ops | CPH and AHT by tenure week, cohort vs peers (same team and skill, same ISO week) | BQ4 |
 | 5. Data quality | Analyst | Manifest values, unresolved rows, duplicates removed, coverage gaps by source | BQ5 |
 
 Every ratio in Looker is a calculated field `SUM(numerator) / SUM(denominator)` over `scorecard` or `scorecard_week`; statuses and streaks are read from `scorecard_week`, never recomputed in Looker; no field uses Looker's default `AVG` on a ratio. Cut order if time runs short (spec §10): page 5 → page 4 (their answers stay in `analysis.md`).

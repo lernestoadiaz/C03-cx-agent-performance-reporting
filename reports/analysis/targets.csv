@@ -1,0 +1,11 @@
+level,key,kpi,target,valid_from,valid_to,set_by,note
+skill,voice,CPH,5.5,2026-06-29,,seed (C03-T09),Voice agents handle ~5.8 contacts per productive hour
+skill,digital,CPH,7.5,2026-06-29,,seed (C03-T09),Digital agents handle ~8 contacts per productive hour
+skill,blended,CPH,6.5,2026-06-29,,seed (C03-T09),
+general,,CPH,6.5,2026-06-29,,seed (C03-T09),Used by team rows (no skill)
+general,,AHT,480,2026-06-29,,seed (C03-T09),"Seconds, lower is better"
+general,,CSAT %,0.85,2026-06-29,,seed (C03-T09),
+general,,QA score,80,2026-06-29,,seed (C03-T09),
+team,Aurora,AHT,450,2026-06-29,2026-08-02,seed (C03-T09),Demo of a team rule that changes mid-period
+team,Aurora,AHT,470,2026-08-03,,seed (C03-T09),Demo: the target moved on 2026-08-03
+agent,E1001,CPH,5.0,2026-08-10,,seed (C03-T09),Demo of an agent rule that starts mid-period (agent rule beats skill rule)

@@ -1,0 +1,1466 @@
+{
+ "run_id": "23bef1aa1406",
+ "seed": 20261217,
+ "period": [
+  "2026-06-29",
+  "2026-09-27"
+ ],
+ "rule": "KPIs are SUM(numerator) / SUM(denominator) over agent-day rows (kpi_catalog.md §4)",
+ "bq1": {
+  "weeks": 13,
+  "first_week": "2026-06-29",
+  "last_week": "2026-09-21",
+  "total": {
+   "cph": 6.5791,
+   "iph": 6.7826,
+   "ipc": 1.0309,
+   "productive_pct": 0.8613
+  },
+  "by_team": [
+   {
+    "team": "Aurora",
+    "skill_mix": {
+     "voice": 9,
+     "blended": 2,
+     "digital": 1
+    },
+    "cph": 6.3083,
+    "iph": 6.4143,
+    "ipc": 1.0168,
+    "productive_pct": 0.8558,
+    "cph_first4": 6.4414,
+    "cph_last4": 6.2107,
+    "cph_first4_without_hires": 6.4414,
+    "cph_last4_without_hires": 6.5112,
+    "cph_week_min": 6.1106,
+    "cph_week_max": 6.5284
+   },
+   {
+    "team": "Boreal",
+    "skill_mix": {
+     "blended": 5,
+     "digital": 4,
+     "voice": 2
+    },
+    "cph": 7.5434,
+    "iph": 7.8992,
+    "ipc": 1.0472,
+    "productive_pct": 0.8625,
+    "cph_first4": 7.5949,
+    "cph_last4": 7.5353,
+    "cph_first4_without_hires": 7.5949,
+    "cph_last4_without_hires": 7.6094,
+    "cph_week_min": 7.1662,
+    "cph_week_max": 7.7164
+   },
+   {
+    "team": "Cedar",
+    "skill_mix": {
+     "blended": 6,
+     "voice": 5
+    },
+    "cph": 6.181,
+    "iph": 6.3078,
+    "ipc": 1.0205,
+    "productive_pct": 0.8639,
+    "cph_first4": 6.2722,
+    "cph_last4": 6.1503,
+    "cph_first4_without_hires": 6.2722,
+    "cph_last4_without_hires": 6.2193,
+    "cph_week_min": 6.0493,
+    "cph_week_max": 6.4178
+   },
+   {
+    "team": "Delta",
+    "skill_mix": {
+     "blended": 5,
+     "voice": 4,
+     "digital": 2
+    },
+    "cph": 6.4734,
+    "iph": 6.6912,
+    "ipc": 1.0337,
+    "productive_pct": 0.8616,
+    "cph_first4": 6.5614,
+    "cph_last4": 6.4508,
+    "cph_first4_without_hires": 6.5614,
+    "cph_last4_without_hires": 6.5272,
+    "cph_week_min": 6.2432,
+    "cph_week_max": 6.6352
+   },
+   {
+    "team": "Ember",
+    "skill_mix": {
+     "voice": 5,
+     "blended": 4,
+     "digital": 3
+    },
+    "cph": 6.4173,
+    "iph": 6.6315,
+    "ipc": 1.0334,
+    "productive_pct": 0.8628,
+    "cph_first4": 6.4326,
+    "cph_last4": 6.4701,
+    "cph_first4_without_hires": 6.4326,
+    "cph_last4_without_hires": 6.5014,
+    "cph_week_min": 6.1394,
+    "cph_week_max": 6.6455
+   }
+  ],
+  "by_skill": [
+   {
+    "skill": "blended",
+    "cph": 6.8524,
+    "iph": 7.0969,
+    "ipc": 1.0357,
+    "productive_pct": 0.8626
+   },
+   {
+    "skill": "digital",
+    "cph": 7.9359,
+    "iph": 8.5439,
+    "ipc": 1.0766,
+    "productive_pct": 0.869
+   },
+   {
+    "skill": "voice",
+    "cph": 5.7712,
+    "iph": 5.7712,
+    "ipc": 1.0,
+    "productive_pct": 0.8571
+   }
+  ],
+  "cph_by_team_and_skill": {
+   "Aurora": {
+    "blended": 7.257,
+    "digital": 7.2585,
+    "voice": 5.9038
+   },
+   "Boreal": {
+    "blended": 7.4873,
+    "digital": 8.2952,
+    "voice": 6.1878
+   },
+   "Cedar": {
+    "blended": 6.5433,
+    "voice": 5.7031
+   },
+   "Delta": {
+    "blended": 6.4397,
+    "digital": 7.9543,
+    "voice": 5.7786
+   },
+   "Ember": {
+    "blended": 6.8451,
+    "digital": 7.6375,
+    "voice": 5.4504
+   }
+  },
+  "agent_cph_spread_by_skill": [
+   {
+    "skill": "blended",
+    "agents": 22.0,
+    "p10": 5.72,
+    "p50": 6.76,
+    "p90": 8.19
+   },
+   {
+    "skill": "digital",
+    "agents": 9.0,
+    "p10": 7.15,
+    "p50": 7.97,
+    "p90": 8.83
+   },
+   {
+    "skill": "voice",
+    "agents": 25.0,
+    "p10": 5.04,
+    "p50": 5.56,
+    "p90": 6.72
+   }
+  ],
+  "company_by_week": [
+   {
+    "week_start": "2026-06-29",
+    "cph": 6.5741,
+    "iph": 6.8499,
+    "productive_pct": 0.8677,
+    "cph_steady": 6.5741,
+    "productive_pct_steady": 0.8677
+   },
+   {
+    "week_start": "2026-07-06",
+    "cph": 6.6992,
+    "iph": 6.9352,
+    "productive_pct": 0.868,
+    "cph_steady": 6.6992,
+    "productive_pct_steady": 0.868
+   },
+   {
+    "week_start": "2026-07-13",
+    "cph": 6.6944,
+    "iph": 6.9118,
+    "productive_pct": 0.8679,
+    "cph_steady": 6.6944,
+    "productive_pct_steady": 0.8679
+   },
+   {
+    "week_start": "2026-07-20",
+    "cph": 6.6797,
+    "iph": 6.8709,
+    "productive_pct": 0.8693,
+    "cph_steady": 6.6797,
+    "productive_pct_steady": 0.8693
+   },
+   {
+    "week_start": "2026-07-27",
+    "cph": 6.6669,
+    "iph": 6.8715,
+    "productive_pct": 0.801,
+    "cph_steady": 6.7014,
+    "productive_pct_steady": 0.868
+   },
+   {
+    "week_start": "2026-08-03",
+    "cph": 6.3826,
+    "iph": 6.5765,
+    "productive_pct": 0.866,
+    "cph_steady": 6.6655,
+    "productive_pct_steady": 0.8685
+   },
+   {
+    "week_start": "2026-08-10",
+    "cph": 6.5407,
+    "iph": 6.7217,
+    "productive_pct": 0.8661,
+    "cph_steady": 6.6801,
+    "productive_pct_steady": 0.8661
+   },
+   {
+    "week_start": "2026-08-17",
+    "cph": 6.5559,
+    "iph": 6.7521,
+    "productive_pct": 0.853,
+    "cph_steady": 6.6881,
+    "productive_pct_steady": 0.8667
+   },
+   {
+    "week_start": "2026-08-24",
+    "cph": 6.5785,
+    "iph": 6.7519,
+    "productive_pct": 0.8698,
+    "cph_steady": 6.7283,
+    "productive_pct_steady": 0.87
+   },
+   {
+    "week_start": "2026-08-31",
+    "cph": 6.5305,
+    "iph": 6.7194,
+    "productive_pct": 0.8687,
+    "cph_steady": 6.6743,
+    "productive_pct_steady": 0.8685
+   },
+   {
+    "week_start": "2026-09-07",
+    "cph": 6.4728,
+    "iph": 6.6936,
+    "productive_pct": 0.8681,
+    "cph_steady": 6.5872,
+    "productive_pct_steady": 0.8681
+   },
+   {
+    "week_start": "2026-09-14",
+    "cph": 6.5459,
+    "iph": 6.739,
+    "productive_pct": 0.8672,
+    "cph_steady": 6.6479,
+    "productive_pct_steady": 0.8673
+   },
+   {
+    "week_start": "2026-09-21",
+    "cph": 6.6335,
+    "iph": 6.8134,
+    "productive_pct": 0.8687,
+    "cph_steady": 6.7164,
+    "productive_pct_steady": 0.8686
+   }
+  ],
+  "steady_excludes": {
+   "hired_in_period": [
+    "E1051",
+    "E1052",
+    "E1053",
+    "E1054",
+    "E1055",
+    "E1056"
+   ],
+   "coverage_gap_days": [
+    "2026-08-08"
+   ]
+  },
+  "p3_movers": [
+   {
+    "employee_id": "E1012",
+    "agent_name": "Julia Cruz",
+    "from": "Boreal",
+    "to": "Ember",
+    "first_day_new_team": "2026-08-28",
+    "days_from": 52,
+    "days_to": 26,
+    "cph_before": 8.5216,
+    "cph_after": 8.3798
+   }
+  ],
+  "p7": {
+   "aht_weighted": 466.29,
+   "aht_avg_of_daily": 477.55,
+   "agents_with_gap_over_10s": 6,
+   "agents_with_calls": 47,
+   "largest_gaps": [
+    {
+     "employee_id": "E1054",
+     "skill": "voice",
+     "weighted": 527.97,
+     "avg_daily": 567.56,
+     "gap": 39.6
+    },
+    {
+     "employee_id": "E1052",
+     "skill": "voice",
+     "weighted": 547.68,
+     "avg_daily": 581.9,
+     "gap": 34.22
+    },
+    {
+     "employee_id": "E1051",
+     "skill": "voice",
+     "weighted": 674.9,
+     "avg_daily": 696.65,
+     "gap": 21.75
+    }
+   ],
+   "team_week_cph_max_gap_avg_of_agents": 0.239
+  }
+ },
+ "bq2": {
+  "targets_file": "reports/analysis/targets.csv",
+  "last_week": "2026-09-21",
+  "team_week_status_counts": {
+   "cph": {
+    "Aurora": {
+     "On target": 2,
+     "Near": 8,
+     "Off target": 3
+    },
+    "Boreal": {
+     "On target": 13
+    },
+    "Cedar": {
+     "Near": 6,
+     "Off target": 7
+    },
+    "Delta": {
+     "On target": 5,
+     "Near": 8
+    },
+    "Ember": {
+     "On target": 2,
+     "Near": 10,
+     "Off target": 1
+    }
+   },
+   "aht_sec": {
+    "Aurora": {
+     "On target": 11,
+     "Near": 2
+    },
+    "Boreal": {
+     "On target": 13
+    },
+    "Cedar": {
+     "On target": 6,
+     "Near": 7
+    },
+    "Delta": {
+     "On target": 9,
+     "Near": 4
+    },
+    "Ember": {
+     "On target": 1,
+     "Near": 12
+    }
+   },
+   "csat_pct": {
+    "Aurora": {
+     "On target": 7,
+     "Near": 5,
+     "Off target": 1
+    },
+    "Boreal": {
+     "On target": 3,
+     "Near": 6,
+     "Off target": 4
+    },
+    "Cedar": {
+     "On target": 12,
+     "Near": 1
+    },
+    "Delta": {
+     "On target": 1,
+     "Near": 6,
+     "Off target": 6
+    },
+    "Ember": {
+     "On target": 11,
+     "Near": 2
+    }
+   },
+   "qa_score": {
+    "Aurora": {
+     "On target": 13
+    },
+    "Boreal": {
+     "On target": 12,
+     "Near": 1
+    },
+    "Cedar": {
+     "On target": 12,
+     "Near": 1
+    },
+    "Delta": {
+     "Near": 5,
+     "Off target": 8
+    },
+    "Ember": {
+     "On target": 13
+    }
+   }
+  },
+  "team_status_last_week": {
+   "Aurora": {
+    "cph": "Near",
+    "aht_sec": "On target",
+    "csat_pct": "Near",
+    "qa_score": "On target"
+   },
+   "Boreal": {
+    "cph": "On target",
+    "aht_sec": "On target",
+    "csat_pct": "On target",
+    "qa_score": "On target"
+   },
+   "Cedar": {
+    "cph": "Off target",
+    "aht_sec": "Near",
+    "csat_pct": "On target",
+    "qa_score": "On target"
+   },
+   "Delta": {
+    "cph": "On target",
+    "aht_sec": "On target",
+    "csat_pct": "Near",
+    "qa_score": "Near"
+   },
+   "Ember": {
+    "cph": "Near",
+    "aht_sec": "Near",
+    "csat_pct": "On target",
+    "qa_score": "On target"
+   }
+  },
+  "team_max_consecutive_off": {
+   "Aurora": {
+    "cph": 3,
+    "aht_sec": 0,
+    "csat_pct": 1,
+    "qa_score": 0
+   },
+   "Boreal": {
+    "cph": 0,
+    "aht_sec": 0,
+    "csat_pct": 4,
+    "qa_score": 0
+   },
+   "Cedar": {
+    "cph": 3,
+    "aht_sec": 0,
+    "csat_pct": 0,
+    "qa_score": 0
+   },
+   "Delta": {
+    "cph": 0,
+    "aht_sec": 0,
+    "csat_pct": 4,
+    "qa_score": 2
+   },
+   "Ember": {
+    "cph": 1,
+    "aht_sec": 0,
+    "csat_pct": 0,
+    "qa_score": 0
+   }
+  },
+  "agents": {
+   "cph": {
+    "agents_with_data": 56,
+    "agents_off_2plus_consecutive": 17,
+    "agents_on_8plus_consecutive": 24,
+    "agents_off_in_last_week_streak_2plus": 7,
+    "longest_off": [
+     {
+      "employee_id": "E1037",
+      "agent_name": "Brian Ortiz",
+      "team": "Delta",
+      "skill": "blended",
+      "weeks": 13
+     },
+     {
+      "employee_id": "E1046",
+      "agent_name": "Manuel Herrera",
+      "team": "Ember",
+      "skill": "voice",
+      "weeks": 13
+     },
+     {
+      "employee_id": "E1030",
+      "agent_name": "Fernanda Flores",
+      "team": "Cedar",
+      "skill": "blended",
+      "weeks": 13
+     },
+     {
+      "employee_id": "E1055",
+      "agent_name": "Manuel Silva",
+      "team": "Delta",
+      "skill": "blended",
+      "weeks": 9
+     },
+     {
+      "employee_id": "E1052",
+      "agent_name": "Héctor Aguilar",
+      "team": "Aurora",
+      "skill": "voice",
+      "weeks": 6
+     }
+    ]
+   },
+   "aht_sec": {
+    "agents_with_data": 47,
+    "agents_off_2plus_consecutive": 20,
+    "agents_on_8plus_consecutive": 16,
+    "agents_off_in_last_week_streak_2plus": 12,
+    "longest_off": [
+     {
+      "employee_id": "E1043",
+      "agent_name": "Carlos Acuña",
+      "team": "Ember",
+      "skill": "voice",
+      "weeks": 13
+     },
+     {
+      "employee_id": "E1030",
+      "agent_name": "Fernanda Flores",
+      "team": "Cedar",
+      "skill": "blended",
+      "weeks": 13
+     },
+     {
+      "employee_id": "E1037",
+      "agent_name": "Brian Ortiz",
+      "team": "Delta",
+      "skill": "blended",
+      "weeks": 13
+     },
+     {
+      "employee_id": "E1046",
+      "agent_name": "Manuel Herrera",
+      "team": "Ember",
+      "skill": "voice",
+      "weeks": 13
+     },
+     {
+      "employee_id": "E1052",
+      "agent_name": "Héctor Aguilar",
+      "team": "Aurora",
+      "skill": "voice",
+      "weeks": 9
+     }
+    ]
+   },
+   "csat_pct": {
+    "agents_with_data": 56,
+    "agents_off_2plus_consecutive": 19,
+    "agents_on_8plus_consecutive": 26,
+    "agents_off_in_last_week_streak_2plus": 12,
+    "longest_off": [
+     {
+      "employee_id": "E1018",
+      "agent_name": "Lucía Ortiz",
+      "team": "Boreal",
+      "skill": "blended",
+      "weeks": 13
+     },
+     {
+      "employee_id": "E1023",
+      "agent_name": "Alejandro Núñez",
+      "team": "Cedar",
+      "skill": "voice",
+      "weeks": 13
+     },
+     {
+      "employee_id": "E1012",
+      "agent_name": "Julia Cruz",
+      "team": "Ember",
+      "skill": "digital",
+      "weeks": 13
+     },
+     {
+      "employee_id": "E1003",
+      "agent_name": "Óscar Ortiz",
+      "team": "Aurora",
+      "skill": "voice",
+      "weeks": 12
+     },
+     {
+      "employee_id": "E1004",
+      "agent_name": "Camila Ibáñez",
+      "team": "Aurora",
+      "skill": "blended",
+      "weeks": 10
+     }
+    ]
+   },
+   "qa_score": {
+    "agents_with_data": 56,
+    "agents_off_2plus_consecutive": 17,
+    "agents_on_8plus_consecutive": 17,
+    "agents_off_in_last_week_streak_2plus": 8,
+    "longest_off": [
+     {
+      "employee_id": "E1023",
+      "agent_name": "Alejandro Núñez",
+      "team": "Cedar",
+      "skill": "voice",
+      "weeks": 9
+     },
+     {
+      "employee_id": "E1012",
+      "agent_name": "Julia Cruz",
+      "team": "Ember",
+      "skill": "digital",
+      "weeks": 8
+     },
+     {
+      "employee_id": "E1053",
+      "agent_name": "Martín Torres",
+      "team": "Boreal",
+      "skill": "blended",
+      "weeks": 7
+     },
+     {
+      "employee_id": "E1040",
+      "agent_name": "Jimena Morales",
+      "team": "Delta",
+      "skill": "blended",
+      "weeks": 6
+     },
+     {
+      "employee_id": "E1031",
+      "agent_name": "Inés Silva",
+      "team": "Delta",
+      "skill": "voice",
+      "weeks": 4
+     }
+    ]
+   }
+  },
+  "team_period_kpis": [
+   {
+    "team": "Aurora",
+    "cph": 6.3083,
+    "aht_sec": 453.9175,
+    "csat_pct": 0.8469,
+    "qa_score": 84.4013
+   },
+   {
+    "team": "Boreal",
+    "cph": 7.5434,
+    "aht_sec": 425.1631,
+    "csat_pct": 0.8195,
+    "qa_score": 81.5274
+   },
+   {
+    "team": "Cedar",
+    "cph": 6.181,
+    "aht_sec": 478.8389,
+    "csat_pct": 0.8794,
+    "qa_score": 83.9739
+   },
+   {
+    "team": "Delta",
+    "cph": 6.4734,
+    "aht_sec": 474.2168,
+    "csat_pct": 0.8186,
+    "qa_score": 75.1458
+   },
+   {
+    "team": "Ember",
+    "cph": 6.4173,
+    "aht_sec": 490.2747,
+    "csat_pct": 0.8937,
+    "qa_score": 85.0676
+   }
+  ],
+  "lowest_csat_agents": [
+   {
+    "employee_id": "E1012",
+    "agent_name": "Julia Cruz",
+    "team": "Boreal",
+    "csat_pct": 0.2107,
+    "responses": 242
+   },
+   {
+    "employee_id": "E1012",
+    "agent_name": "Julia Cruz",
+    "team": "Ember",
+    "csat_pct": 0.225,
+    "responses": 120
+   },
+   {
+    "employee_id": "E1040",
+    "agent_name": "Jimena Morales",
+    "team": "Delta",
+    "csat_pct": 0.3363,
+    "responses": 223
+   },
+   {
+    "employee_id": "E1023",
+    "agent_name": "Alejandro Núñez",
+    "team": "Cedar",
+    "csat_pct": 0.5633,
+    "responses": 403
+   },
+   {
+    "employee_id": "E1004",
+    "agent_name": "Camila Ibáñez",
+    "team": "Aurora",
+    "csat_pct": 0.6211,
+    "responses": 417
+   }
+  ],
+  "team_csat_without_lowest3": {
+   "Aurora": {
+    "csat_pct": 0.8469,
+    "without_lowest3": 0.908,
+    "lowest3": [
+     "E1004",
+     "E1003",
+     "E1006"
+    ]
+   },
+   "Boreal": {
+    "csat_pct": 0.8195,
+    "without_lowest3": 0.901,
+    "lowest3": [
+     "E1012",
+     "E1053",
+     "E1018"
+    ]
+   },
+   "Cedar": {
+    "csat_pct": 0.8794,
+    "without_lowest3": 0.9403,
+    "lowest3": [
+     "E1023",
+     "E1054",
+     "E1025"
+    ]
+   },
+   "Delta": {
+    "csat_pct": 0.8186,
+    "without_lowest3": 0.8794,
+    "lowest3": [
+     "E1040",
+     "E1039",
+     "E1031"
+    ]
+   },
+   "Ember": {
+    "csat_pct": 0.8937,
+    "without_lowest3": 0.9403,
+    "lowest3": [
+     "E1012",
+     "E1050",
+     "E1047"
+    ]
+   }
+  },
+  "p1": {
+   "delta_qa": 75.15,
+   "rest_qa": 83.76,
+   "gap": 8.61,
+   "qa_by_team": [
+    {
+     "team": "Aurora",
+     "qa_score": 84.4013,
+     "qa_critical_rate": 0.0263
+    },
+    {
+     "team": "Boreal",
+     "qa_score": 81.5274,
+     "qa_critical_rate": 0.0411
+    },
+    {
+     "team": "Cedar",
+     "qa_score": 83.9739,
+     "qa_critical_rate": 0.0327
+    },
+    {
+     "team": "Delta",
+     "qa_score": 75.1458,
+     "qa_critical_rate": 0.0417
+    },
+    {
+     "team": "Ember",
+     "qa_score": 85.0676,
+     "qa_critical_rate": 0.0135
+    }
+   ]
+  },
+  "p2_cedar_by_supervisor": [
+   {
+    "supervisor": "Gloria Inzunza",
+    "first_day": "2026-06-29",
+    "last_day": "2026-08-12",
+    "cph": 6.235,
+    "aht_sec": 474.1388,
+    "csat_pct": 0.8764,
+    "qa_score": 84.2143
+   },
+   {
+    "supervisor": "Mauricio Elizondo",
+    "first_day": "2026-08-13",
+    "last_day": "2026-09-27",
+    "cph": 6.131,
+    "aht_sec": 483.0668,
+    "csat_pct": 0.882,
+    "qa_score": 83.7711
+   }
+  ]
+ },
+ "bq3": {
+  "population": {
+   "agents": 47,
+   "min_calls": 200,
+   "min_evaluations": 4,
+   "qa_evaluations_per_agent": [
+    7,
+    13.2,
+    16
+   ],
+   "skills": {
+    "voice": 25,
+    "blended": 22
+   }
+  },
+  "pearson": {
+   "aht_qa": 0.266,
+   "aht_csat": 0.342,
+   "aht_qa_vs_team": 0.296
+  },
+  "spearman": {
+   "aht_qa": 0.237,
+   "aht_csat": 0.404,
+   "aht_qa_vs_team": 0.28
+  },
+  "by_aht_quartile": [
+   {
+    "aht_quartile": "Q1 fastest",
+    "aht_sec": 390.0588,
+    "qa_score": 82.2,
+    "csat_pct": 0.824,
+    "agents": 12,
+    "qa_vs_team": -1.2201
+   },
+   {
+    "aht_quartile": "Q2",
+    "aht_sec": 456.6215,
+    "qa_score": 77.2903,
+    "csat_pct": 0.8205,
+    "agents": 12,
+    "qa_vs_team": -3.1279
+   },
+   {
+    "aht_quartile": "Q3",
+    "aht_sec": 495.6765,
+    "qa_score": 83.9935,
+    "csat_pct": 0.8851,
+    "agents": 11,
+    "qa_vs_team": 1.612
+   },
+   {
+    "aht_quartile": "Q4 slowest",
+    "aht_sec": 556.519,
+    "qa_score": 84.1921,
+    "csat_pct": 0.907,
+    "agents": 12,
+    "qa_vs_team": 1.3385
+   }
+  ],
+  "fastest5": [
+   {
+    "employee_id": "E1019",
+    "agent_name": "Julia Ibáñez",
+    "team": "Boreal",
+    "skill": "blended",
+    "aht_sec": 336.1996,
+    "qa_score": 78.5,
+    "csat_pct": 0.7701,
+    "qa_vs_team": -3.0274
+   },
+   {
+    "employee_id": "E1022",
+    "agent_name": "Raúl Martínez",
+    "team": "Cedar",
+    "skill": "blended",
+    "aht_sec": 344.6352,
+    "qa_score": 80.1667,
+    "csat_pct": 0.881,
+    "qa_vs_team": -3.8072
+   },
+   {
+    "employee_id": "E1011",
+    "agent_name": "Camila Pérez",
+    "team": "Boreal",
+    "skill": "voice",
+    "aht_sec": 366.3221,
+    "qa_score": 86.0,
+    "csat_pct": 0.9333,
+    "qa_vs_team": 4.4726
+   },
+   {
+    "employee_id": "E1018",
+    "agent_name": "Lucía Ortiz",
+    "team": "Boreal",
+    "skill": "blended",
+    "aht_sec": 371.0508,
+    "qa_score": 74.8125,
+    "csat_pct": 0.6281,
+    "qa_vs_team": -6.7149
+   },
+   {
+    "employee_id": "E1008",
+    "agent_name": "Laura Pérez",
+    "team": "Aurora",
+    "skill": "voice",
+    "aht_sec": 378.4724,
+    "qa_score": 85.4286,
+    "csat_pct": 0.8824,
+    "qa_vs_team": 1.0273
+   }
+  ],
+  "fastest5_vs_rest": {
+   "aht": [
+    362.6,
+    480.8
+   ],
+   "qa": [
+    80.97,
+    82.02
+   ],
+   "csat": [
+    0.8264,
+    0.859
+   ]
+  }
+ },
+ "bq4": {
+  "cohort_hire_date": "2026-07-27",
+  "cohort_size": 5,
+  "rule": {
+   "cph_share": 0.9,
+   "aht_share": 1.1,
+   "peers": "same team and skill, same ISO week, cohort excluded"
+  },
+  "members": [
+   {
+    "employee_id": "E1052",
+    "agent_name": "Héctor Aguilar",
+    "team": "Aurora",
+    "skill": "voice",
+    "peers_min": 6,
+    "peers_max": 7,
+    "first_week_reached": 7,
+    "weeks_reached": 1,
+    "reached_through_end_from_week": null,
+    "last_week": 9,
+    "last_cph_rel": 0.933,
+    "last_aht_rel": 1.106
+   },
+   {
+    "employee_id": "E1053",
+    "agent_name": "Martín Torres",
+    "team": "Boreal",
+    "skill": "blended",
+    "peers_min": 4,
+    "peers_max": 4,
+    "first_week_reached": null,
+    "weeks_reached": 0,
+    "reached_through_end_from_week": null,
+    "last_week": 9,
+    "last_cph_rel": 0.868,
+    "last_aht_rel": 1.044
+   },
+   {
+    "employee_id": "E1054",
+    "agent_name": "Lucía Ríos",
+    "team": "Cedar",
+    "skill": "voice",
+    "peers_min": 4,
+    "peers_max": 4,
+    "first_week_reached": 5,
+    "weeks_reached": 4,
+    "reached_through_end_from_week": 8,
+    "last_week": 9,
+    "last_cph_rel": 0.974,
+    "last_aht_rel": 1.04
+   },
+   {
+    "employee_id": "E1055",
+    "agent_name": "Manuel Silva",
+    "team": "Delta",
+    "skill": "blended",
+    "peers_min": 3,
+    "peers_max": 4,
+    "first_week_reached": null,
+    "weeks_reached": 0,
+    "reached_through_end_from_week": null,
+    "last_week": 9,
+    "last_cph_rel": 0.813,
+    "last_aht_rel": 1.15
+   },
+   {
+    "employee_id": "E1056",
+    "agent_name": "Diana Ortiz",
+    "team": "Ember",
+    "skill": "voice",
+    "peers_min": 4,
+    "peers_max": 4,
+    "first_week_reached": 2,
+    "weeks_reached": 8,
+    "reached_through_end_from_week": 2,
+    "last_week": 9,
+    "last_cph_rel": 1.179,
+    "last_aht_rel": 0.87
+   }
+  ],
+  "curve_median": [
+   {
+    "tenure_week": 1,
+    "cph_rel": 0.649,
+    "aht_rel": 1.578
+   },
+   {
+    "tenure_week": 2,
+    "cph_rel": 0.749,
+    "aht_rel": 1.372
+   },
+   {
+    "tenure_week": 3,
+    "cph_rel": 0.824,
+    "aht_rel": 1.274
+   },
+   {
+    "tenure_week": 4,
+    "cph_rel": 0.867,
+    "aht_rel": 1.167
+   },
+   {
+    "tenure_week": 5,
+    "cph_rel": 0.869,
+    "aht_rel": 1.142
+   },
+   {
+    "tenure_week": 6,
+    "cph_rel": 0.888,
+    "aht_rel": 1.078
+   },
+   {
+    "tenure_week": 7,
+    "cph_rel": 0.924,
+    "aht_rel": 1.122
+   },
+   {
+    "tenure_week": 8,
+    "cph_rel": 0.891,
+    "aht_rel": 1.114
+   },
+   {
+    "tenure_week": 9,
+    "cph_rel": 0.933,
+    "aht_rel": 1.044
+   }
+  ],
+  "reached_in_period": 3
+ },
+ "bq5": {
+  "interactions_without_identity": {
+   "calls": 188,
+   "replies": 260,
+   "share": 0.00272,
+   "all_interactions": 164943
+  },
+  "resolved_share_by_source": {
+   "agent-states": 0.9976,
+   "calls": 0.99784,
+   "csat": 0.99691,
+   "qa": 0.98151,
+   "ticket-events": 0.99655
+  },
+  "x4_totals_rows": {
+   "calls_rows": 93,
+   "state_rows": 92,
+   "aht_fixed": 466.3,
+   "aht_if_kept": 934.6,
+   "productive_pct_fixed": 0.8613,
+   "productive_pct_if_kept": 0.4299
+  },
+  "x5_duplicate_export": {
+   "file": "calls_2026-07-19_reexport.csv",
+   "day": "2026-07-19",
+   "rows": 355,
+   "day_calls_fixed": 353,
+   "day_calls_if_kept": 708,
+   "day_cph_fixed": 7.002,
+   "day_cph_if_kept": 10.338,
+   "period_cph_fixed": 6.5791,
+   "period_cph_if_kept": 6.5937
+  },
+  "x6_missing_ticket_day": {
+   "day": "2026-08-08",
+   "weekday": "Saturday",
+   "week_start": "2026-08-03",
+   "digital_blended_agents_that_day": 22,
+   "tickets_touched_that_day": 0,
+   "cph_that_day": 2.017,
+   "cph_same_weekday_other_weeks": 6.709,
+   "week_cph_with_gap_day": 6.855,
+   "week_cph_without_gap_day": 7.06,
+   "csat_name_fallbacks_next_days": 11
+  },
+  "x7_unknown_state": {
+   "state": "Coaching",
+   "seconds": 192000,
+   "productive_pct_fixed": 0.86132,
+   "productive_pct_if_dropped": 0.86296,
+   "productive_pct_if_productive": 0.86322
+  },
+  "x8_reused_login": {
+   "login": "clara01",
+   "holders": [
+    {
+     "phone_login": "clara01",
+     "employee_id": "E1001",
+     "first_day": "2026-06-29",
+     "last_day": "2026-08-03",
+     "calls": 1122
+    },
+    {
+     "phone_login": "clara01",
+     "employee_id": "E1051",
+     "first_day": "2026-08-17",
+     "last_day": "2026-09-25",
+     "calls": 761
+    }
+   ],
+   "calls_misattributed_without_validity": 761,
+   "new_hire_cph_fixed": 4.14,
+   "new_hire_aht_fixed": 674.9,
+   "new_hire_rows_lost_without_validity": 29
+  },
+  "x9_contractor": {
+   "calls": 188,
+   "replies": 260,
+   "share_of_interactions": 0.00272,
+   "aht_fixed": 466.29,
+   "aht_if_included": 466.47
+  },
+  "x2_qa_typos": {
+   "evaluations": 14,
+   "share": 0.0185,
+   "qa_fixed": 82.087,
+   "qa_if_included": 82.123
+  },
+  "csat_attribution": {
+   "by_rule": {
+    "contact_name_mismatch": 321,
+    "contact_name_ok": 19623,
+    "name_fallback": 26,
+    "unresolved": 62
+   },
+   "responses_to_other_agent_by_name": 0,
+   "responses_unmatched_by_name": 383,
+   "agents_csat_change_over_1pt_by_name": 0,
+   "max_agent_csat_change_by_name": 0.0067
+  },
+  "x2_name_matching": {
+   "csat": {
+    "rows": 20032,
+    "unmatched_exact_text": 3505,
+    "unmatched_after_normalization": 383,
+    "share_exact": 0.175,
+    "share_normalized": 0.0191
+   },
+   "qa": {
+    "rows": 757,
+    "unmatched_exact_text": 136,
+    "unmatched_after_normalization": 14,
+    "share_exact": 0.1797,
+    "share_normalized": 0.0185
+   }
+  }
+ },
+ "data_quality": {
+  "run_id": "23bef1aa1406",
+  "period": [
+   "2026-06-29",
+   "2026-09-27"
+  ],
+  "agent_day_rows": 3702,
+  "employees": 56,
+  "aliases": 168,
+  "alias_overrides": 0,
+  "staging_rows": {
+   "roster": 56,
+   "team_history": 68,
+   "agent_states": 290973,
+   "calls": 87419,
+   "ticket_events": 177646,
+   "csat": 20032,
+   "qa": 757
+  },
+  "clean_rows": {
+   "states": 290881,
+   "calls": 86971,
+   "ticket_events": 177646,
+   "csat": 20032,
+   "qa": 757
+  },
+  "checks": [
+   {
+    "source": "agent-states",
+    "check_name": "resolved_share",
+    "value": 0.9976,
+    "entries": 1
+   },
+   {
+    "source": "agent-states",
+    "check_name": "totals_rows_dropped",
+    "value": 92.0,
+    "entries": 1
+   },
+   {
+    "source": "agent-states",
+    "check_name": "unknown_state_seconds",
+    "value": 192000.0,
+    "entries": 1
+   },
+   {
+    "source": "agent-states",
+    "check_name": "unresolved_rows",
+    "value": 698.0,
+    "entries": 11
+   },
+   {
+    "source": "calls",
+    "check_name": "duplicate_rows_removed",
+    "value": 355.0,
+    "entries": 1
+   },
+   {
+    "source": "calls",
+    "check_name": "resolved_share",
+    "value": 0.9978,
+    "entries": 1
+   },
+   {
+    "source": "calls",
+    "check_name": "totals_rows_dropped",
+    "value": 93.0,
+    "entries": 1
+   },
+   {
+    "source": "calls",
+    "check_name": "unresolved_rows",
+    "value": 188.0,
+    "entries": 11
+   },
+   {
+    "source": "csat",
+    "check_name": "csat_name_fallback",
+    "value": 26.0,
+    "entries": 5
+   },
+   {
+    "source": "csat",
+    "check_name": "csat_name_mismatch",
+    "value": 321.0,
+    "entries": 1
+   },
+   {
+    "source": "csat",
+    "check_name": "resolved_share",
+    "value": 0.9969,
+    "entries": 1
+   },
+   {
+    "source": "csat",
+    "check_name": "unresolved_rows",
+    "value": 62.0,
+    "entries": 22
+   },
+   {
+    "source": "qa",
+    "check_name": "resolved_share",
+    "value": 0.9815,
+    "entries": 1
+   },
+   {
+    "source": "qa",
+    "check_name": "unresolved_rows",
+    "value": 14.0,
+    "entries": 14
+   },
+   {
+    "source": "ticket-events",
+    "check_name": "coverage_gap",
+    "value": 1.0,
+    "entries": 1
+   },
+   {
+    "source": "ticket-events",
+    "check_name": "resolved_share",
+    "value": 0.9965,
+    "entries": 1
+   },
+   {
+    "source": "ticket-events",
+    "check_name": "unresolved_rows",
+    "value": 613.0,
+    "entries": 12
+   }
+  ],
+  "unresolved_by_identifier": [
+   {
+    "source": "agent-states",
+    "detail": "phone_login=ext.contractor01",
+    "rows": 698.0
+   },
+   {
+    "source": "calls",
+    "detail": "phone_login=ext.contractor01",
+    "rows": 188.0
+   },
+   {
+    "source": "csat",
+    "detail": "agent_name=Ríos, Teresa",
+    "rows": 6.0
+   },
+   {
+    "source": "csat",
+    "detail": "agent_name=Teresa Rios",
+    "rows": 2.0
+   },
+   {
+    "source": "csat",
+    "detail": "agent_name=Teresa Ríos",
+    "rows": 52.0
+   },
+   {
+    "source": "csat",
+    "detail": "agent_name=Teresa Ríso",
+    "rows": 1.0
+   },
+   {
+    "source": "csat",
+    "detail": "agent_name=Óscar Moralse",
+    "rows": 1.0
+   },
+   {
+    "source": "qa",
+    "detail": "evaluated_agent=Camila Iábñez",
+    "rows": 1.0
+   },
+   {
+    "source": "qa",
+    "detail": "evaluated_agent=Carlos Acuañ",
+    "rows": 1.0
+   },
+   {
+    "source": "qa",
+    "detail": "evaluated_agent=Elena Esquievl",
+    "rows": 1.0
+   },
+   {
+    "source": "qa",
+    "detail": "evaluated_agent=Jimena Molian",
+    "rows": 1.0
+   },
+   {
+    "source": "qa",
+    "detail": "evaluated_agent=Julia Fuenets",
+    "rows": 1.0
+   },
+   {
+    "source": "qa",
+    "detail": "evaluated_agent=Julia Ibñáez",
+    "rows": 1.0
+   },
+   {
+    "source": "qa",
+    "detail": "evaluated_agent=Julia Iábñez",
+    "rows": 1.0
+   },
+   {
+    "source": "qa",
+    "detail": "evaluated_agent=Kevin Nvaarro",
+    "rows": 1.0
+   },
+   {
+    "source": "qa",
+    "detail": "evaluated_agent=Sara Ibáñze",
+    "rows": 1.0
+   },
+   {
+    "source": "qa",
+    "detail": "evaluated_agent=Sara Ibñáez",
+    "rows": 1.0
+   },
+   {
+    "source": "qa",
+    "detail": "evaluated_agent=Teresa Duatre",
+    "rows": 1.0
+   },
+   {
+    "source": "qa",
+    "detail": "evaluated_agent=Víctor Roajs",
+    "rows": 1.0
+   },
+   {
+    "source": "qa",
+    "detail": "evaluated_agent=Yolanda Moralse",
+    "rows": 1.0
+   },
+   {
+    "source": "qa",
+    "detail": "evaluated_agent=Yolanda Mroales",
+    "rows": 1.0
+   },
+   {
+    "source": "ticket-events",
+    "detail": "agent_email=contractor01@partner.example.com",
+    "rows": 613.0
+   }
+  ]
+ }
+}

@@ -9,6 +9,7 @@ from __future__ import annotations
 
 import json
 import re
+import time
 import unicodedata
 from datetime import date
 from pathlib import Path
@@ -81,6 +82,20 @@ def run(tmp_path_factory):
     )
     yield ns
     con.close()
+
+
+@pytest.fixture(scope="session")
+def scale_run(tmp_path_factory):
+    """One fresh 364-day run in temporary folders, shared by the slow tests (no dependency on local data/)."""
+    raw = tmp_path_factory.mktemp("scale_raw")
+    out = tmp_path_factory.mktemp("scale_out")
+    t = time.perf_counter()
+    gen = generate.build("scale")
+    generate.write(gen, "scale", overwrite=True, raw_dir=raw)
+    t_generate = time.perf_counter() - t
+    del gen
+    result = pipeline.run("scale", raw_dir=raw, out_dir=out)
+    return SimpleNamespace(raw=raw, out=out, result=result, t_generate=t_generate)
 
 
 @pytest.fixture(scope="session")
