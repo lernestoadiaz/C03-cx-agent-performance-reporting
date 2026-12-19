@@ -1,6 +1,6 @@
 # Report design (Google Sheets + Looker Studio)
 
-> **Status:** design v0.2 (C03-T06, revised after the E2 review). Built in C03-T09 (Sheets + Apps Script) and C03-T10 (Looker Studio).
+> **Status:** design v0.3 (C03-T06, revised after the E2 review; implementation notes added in C03-T09). Apps Script built in `apps_script/`; Looker Studio in C03-T10.
 > Split of responsibilities: KPIs are defined only in DuckDB (`kpi_catalog.md`). Apps Script loads and validates the published table, applies targets and builds the presentation. Looker Studio reads the sheet.
 
 ## 1. Data flow
@@ -75,6 +75,15 @@ Overlapping rules at the same level and key are rejected at refresh time and rep
 | ⚪ No data | denominator = 0 | denominator = 0 |
 
 The colour is paired with the text label (accessibility: not colour-only).
+
+**Implementation notes (C03-T09):**
+- A fifth status, ⚪ *No target*, appears when no rule is in force for that date (the report still loads). *No data* = denominator 0.
+- CSAT % targets are stored as fractions and shown as percentages (type `85%`). Every refresh also rejects: unknown level or KPI, missing key, non-numeric target, `valid_to` before `valid_from`, and overlaps.
+- Streaks (`<kpi>_weeks_off`, `<kpi>_weeks_on`) count consecutive weeks *with data and a target*. A week with *No data* or *No target* neither extends nor breaks a streak (its cells stay empty); *Near* breaks both. Reason: QA has ~1 evaluation per agent per week, so most weeks have no QA data.
+- Dates are written as Sheets serial numbers (no time-zone conversion); `scorecard` and `scorecard_week` carry plain status text, and the human tabs (`daily`, `period`) add the icon.
+- The `period` month view is aggregated in the script from `data_agent_day` with the same functions; streaks exist only for weeks.
+- Manifest checks at refresh: rows, SHA-256 of both CSVs, every measure sum overall and per team, duplicate agent-days, dates inside the period.
+- Seed targets include two demos: team Aurora AHT 450 s until 2026-08-02 then 470 s; agent E1001 CPH 5.0 from 2026-08-10. Delete them before using the report for real decisions.
 
 **Seed targets (general level)** — starting values; recalibrated after the generator is built (C03-T07) so that the planted stories produce a mix of on/near/off:
 
