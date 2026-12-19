@@ -1,0 +1,87 @@
+source,check_name,date,value,detail
+agent-states,resolved_share,,0.9976,
+agent-states,totals_rows_dropped,,92.0,
+agent-states,unknown_state_seconds,,192000.0,state=Coaching
+agent-states,unresolved_rows,2026-08-28,66.0,phone_login=ext.contractor01
+agent-states,unresolved_rows,2026-08-31,60.0,phone_login=ext.contractor01
+agent-states,unresolved_rows,2026-09-01,79.0,phone_login=ext.contractor01
+agent-states,unresolved_rows,2026-09-02,50.0,phone_login=ext.contractor01
+agent-states,unresolved_rows,2026-09-03,56.0,phone_login=ext.contractor01
+agent-states,unresolved_rows,2026-09-04,60.0,phone_login=ext.contractor01
+agent-states,unresolved_rows,2026-09-07,66.0,phone_login=ext.contractor01
+agent-states,unresolved_rows,2026-09-08,57.0,phone_login=ext.contractor01
+agent-states,unresolved_rows,2026-09-09,70.0,phone_login=ext.contractor01
+agent-states,unresolved_rows,2026-09-10,73.0,phone_login=ext.contractor01
+agent-states,unresolved_rows,2026-09-11,61.0,phone_login=ext.contractor01
+calls,duplicate_rows_removed,2026-07-19,355.0,calls_2026-07-19_reexport.csv
+calls,resolved_share,,0.997838,
+calls,totals_rows_dropped,,93.0,
+calls,unresolved_rows,2026-08-28,18.0,phone_login=ext.contractor01
+calls,unresolved_rows,2026-08-31,16.0,phone_login=ext.contractor01
+calls,unresolved_rows,2026-09-01,22.0,phone_login=ext.contractor01
+calls,unresolved_rows,2026-09-02,13.0,phone_login=ext.contractor01
+calls,unresolved_rows,2026-09-03,15.0,phone_login=ext.contractor01
+calls,unresolved_rows,2026-09-04,16.0,phone_login=ext.contractor01
+calls,unresolved_rows,2026-09-07,18.0,phone_login=ext.contractor01
+calls,unresolved_rows,2026-09-08,15.0,phone_login=ext.contractor01
+calls,unresolved_rows,2026-09-09,19.0,phone_login=ext.contractor01
+calls,unresolved_rows,2026-09-10,20.0,phone_login=ext.contractor01
+calls,unresolved_rows,2026-09-11,16.0,phone_login=ext.contractor01
+csat,csat_name_fallback,2026-06-29,8.0,contact not found; attributed by typed name
+csat,csat_name_fallback,2026-06-30,4.0,contact not found; attributed by typed name
+csat,csat_name_fallback,2026-07-01,3.0,contact not found; attributed by typed name
+csat,csat_name_fallback,2026-08-08,2.0,contact not found; attributed by typed name
+csat,csat_name_fallback,2026-08-09,9.0,contact not found; attributed by typed name
+csat,csat_name_mismatch,,321.0,typed name does not resolve to the contact agent
+csat,resolved_share,,0.996905,
+csat,unresolved_rows,2026-08-09,1.0,agent_name=Óscar Moralse
+csat,unresolved_rows,2026-08-28,4.0,agent_name=Teresa Ríos
+csat,unresolved_rows,2026-08-29,1.0,agent_name=Teresa Ríos
+csat,unresolved_rows,2026-08-31,5.0,agent_name=Teresa Ríos
+csat,unresolved_rows,2026-09-01,1.0,agent_name=Teresa Rios
+csat,unresolved_rows,2026-09-01,7.0,agent_name=Teresa Ríos
+csat,unresolved_rows,2026-09-01,1.0,agent_name=Teresa Ríso
+csat,unresolved_rows,2026-09-02,4.0,agent_name=Teresa Ríos
+csat,unresolved_rows,2026-09-03,2.0,agent_name=Teresa Ríos
+csat,unresolved_rows,2026-09-04,1.0,"agent_name=Ríos, Teresa"
+csat,unresolved_rows,2026-09-04,5.0,agent_name=Teresa Ríos
+csat,unresolved_rows,2026-09-07,1.0,"agent_name=Ríos, Teresa"
+csat,unresolved_rows,2026-09-07,4.0,agent_name=Teresa Ríos
+csat,unresolved_rows,2026-09-08,1.0,agent_name=Teresa Rios
+csat,unresolved_rows,2026-09-08,3.0,agent_name=Teresa Ríos
+csat,unresolved_rows,2026-09-09,1.0,"agent_name=Ríos, Teresa"
+csat,unresolved_rows,2026-09-09,4.0,agent_name=Teresa Ríos
+csat,unresolved_rows,2026-09-10,2.0,"agent_name=Ríos, Teresa"
+csat,unresolved_rows,2026-09-10,5.0,agent_name=Teresa Ríos
+csat,unresolved_rows,2026-09-11,1.0,"agent_name=Ríos, Teresa"
+csat,unresolved_rows,2026-09-11,5.0,agent_name=Teresa Ríos
+csat,unresolved_rows,2026-09-12,3.0,agent_name=Teresa Ríos
+qa,resolved_share,,0.981506,
+qa,unresolved_rows,2026-07-22,1.0,evaluated_agent=Yolanda Moralse
+qa,unresolved_rows,2026-07-29,1.0,evaluated_agent=Elena Esquievl
+qa,unresolved_rows,2026-08-03,1.0,evaluated_agent=Julia Ibñáez
+qa,unresolved_rows,2026-08-11,1.0,evaluated_agent=Kevin Nvaarro
+qa,unresolved_rows,2026-08-14,1.0,evaluated_agent=Víctor Roajs
+qa,unresolved_rows,2026-08-18,1.0,evaluated_agent=Sara Ibáñze
+qa,unresolved_rows,2026-09-01,1.0,evaluated_agent=Julia Iábñez
+qa,unresolved_rows,2026-09-01,1.0,evaluated_agent=Yolanda Mroales
+qa,unresolved_rows,2026-09-03,1.0,evaluated_agent=Carlos Acuañ
+qa,unresolved_rows,2026-09-03,1.0,evaluated_agent=Julia Fuenets
+qa,unresolved_rows,2026-09-03,1.0,evaluated_agent=Teresa Duatre
+qa,unresolved_rows,2026-09-22,1.0,evaluated_agent=Camila Iábñez
+qa,unresolved_rows,2026-09-23,1.0,evaluated_agent=Sara Ibñáez
+qa,unresolved_rows,2026-09-24,1.0,evaluated_agent=Jimena Molian
+ticket-events,coverage_gap,2026-08-08,1.0,no file for this date
+ticket-events,resolved_share,,0.996549,
+ticket-events,unresolved_rows,2026-08-28,24.0,agent_email=contractor01@partner.example.com
+ticket-events,unresolved_rows,2026-08-31,77.0,agent_email=contractor01@partner.example.com
+ticket-events,unresolved_rows,2026-09-01,28.0,agent_email=contractor01@partner.example.com
+ticket-events,unresolved_rows,2026-09-02,70.0,agent_email=contractor01@partner.example.com
+ticket-events,unresolved_rows,2026-09-03,52.0,agent_email=contractor01@partner.example.com
+ticket-events,unresolved_rows,2026-09-04,59.0,agent_email=contractor01@partner.example.com
+ticket-events,unresolved_rows,2026-09-05,1.0,agent_email=contractor01@partner.example.com
+ticket-events,unresolved_rows,2026-09-07,48.0,agent_email=contractor01@partner.example.com
+ticket-events,unresolved_rows,2026-09-08,64.0,agent_email=contractor01@partner.example.com
+ticket-events,unresolved_rows,2026-09-09,67.0,agent_email=contractor01@partner.example.com
+ticket-events,unresolved_rows,2026-09-10,69.0,agent_email=contractor01@partner.example.com
+ticket-events,unresolved_rows,2026-09-11,54.0,agent_email=contractor01@partner.example.com

@@ -1,0 +1,126 @@
+{
+  "run_id": "23bef1aa1406",
+  "period": "published",
+  "start": "2026-06-29",
+  "end": "2026-09-27",
+  "seed": 20261217,
+  "generator_config_hash": "37aec3ac7a65d0a8",
+  "raw_run_manifest_sha256": "49ad165ce3288c6ae0ef2bb77e1108c37d036543ef448e534b538e183b55439a",
+  "files": {
+    "agent_day.csv": {
+      "rows": 3702,
+      "sha256": "bea239d11d6e5f0869eddd4cdda3f428b58e67a29f1f159c9e1e3460b6e02af2"
+    },
+    "data_quality.csv": {
+      "sha256": "7c34446cc331ad4381a7f76890991f07232bad6621129911367b7588b7fc14d1"
+    }
+  },
+  "measure_sums": {
+    "logged_sec": 101366880,
+    "productive_sec": 87309480,
+    "calls_handled": 86783,
+    "call_handle_sec": 40465702,
+    "tickets_touched": 72777,
+    "ticket_replies": 77712,
+    "tickets_solved": 45374,
+    "contacts": 159560,
+    "interactions": 164495,
+    "csat_responses": 19970,
+    "csat_satisfied": 17006,
+    "qa_evaluations": 743,
+    "qa_score_sum": 60991,
+    "qa_critical_fails": 23
+  },
+  "measure_sums_by_team": {
+    "Aurora": {
+      "logged_sec": 20117280,
+      "productive_sec": 17216280,
+      "calls_handled": 22655,
+      "call_handle_sec": 10283502,
+      "tickets_touched": 7513,
+      "ticket_replies": 8020,
+      "tickets_solved": 4706,
+      "contacts": 30168,
+      "interactions": 30675,
+      "csat_responses": 4140,
+      "csat_satisfied": 3506,
+      "qa_evaluations": 152,
+      "qa_score_sum": 12829,
+      "qa_critical_fails": 4
+    },
+    "Boreal": {
+      "logged_sec": 19801680,
+      "productive_sec": 17078880,
+      "calls_handled": 11891,
+      "call_handle_sec": 5055614,
+      "tickets_touched": 23896,
+      "ticket_replies": 25584,
+      "tickets_solved": 14968,
+      "contacts": 35787,
+      "interactions": 37475,
+      "csat_responses": 4139,
+      "csat_satisfied": 3392,
+      "qa_evaluations": 146,
+      "qa_score_sum": 11903,
+      "qa_critical_fails": 6
+    },
+    "Cedar": {
+      "logged_sec": 20605680,
+      "productive_sec": 17800680,
+      "calls_handled": 19628,
+      "call_handle_sec": 9398649,
+      "tickets_touched": 10935,
+      "ticket_replies": 11562,
+      "tickets_solved": 6779,
+      "contacts": 30563,
+      "interactions": 31190,
+      "csat_responses": 4020,
+      "csat_satisfied": 3535,
+      "qa_evaluations": 153,
+      "qa_score_sum": 12848,
+      "qa_critical_fails": 5
+    },
+    "Delta": {
+      "logged_sec": 20174160,
+      "productive_sec": 17381160,
+      "calls_handled": 16156,
+      "call_handle_sec": 7661447,
+      "tickets_touched": 15098,
+      "ticket_replies": 16150,
+      "tickets_solved": 9369,
+      "contacts": 31254,
+      "interactions": 32306,
+      "csat_responses": 3759,
+      "csat_satisfied": 3077,
+      "qa_evaluations": 144,
+      "qa_score_sum": 10821,
+      "qa_critical_fails": 6
+    },
+    "Ember": {
+      "logged_sec": 20668080,
+      "productive_sec": 17832480,
+      "calls_handled": 16453,
+      "call_handle_sec": 8066490,
+      "tickets_touched": 15335,
+      "ticket_replies": 16396,
+      "tickets_solved": 9552,
+      "contacts": 31788,
+      "interactions": 32849,
+      "csat_responses": 3912,
+      "csat_satisfied": 3496,
+      "qa_evaluations": 148,
+      "qa_score_sum": 12590,
+      "qa_critical_fails": 2
+    }
+  },
+  "kpi_totals": {
+    "cph": 6.579079,
+    "iph": 6.782562,
+    "ipc": 1.030929,
+    "aht_sec": 466.286047,
+    "csat_pct": 0.851577,
+    "qa_score": 82.087483,
+    "qa_critical_rate": 0.030956,
+    "productive_pct": 0.861322
+  }
+}

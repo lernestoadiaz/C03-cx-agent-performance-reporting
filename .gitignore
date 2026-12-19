@@ -12,6 +12,10 @@ secrets*.json
 data/raw/
 data/processed/*
 !data/processed/.gitkeep
+# Published table, manifest and data quality (C03-E03, 0.5 MB) are versioned; the DuckDB file and scale run stay local
+!data/processed/agent_day.csv
+!data/processed/data_quality.csv
+!data/processed/manifest.json
 
 # Environments and caches
 .venv*/
