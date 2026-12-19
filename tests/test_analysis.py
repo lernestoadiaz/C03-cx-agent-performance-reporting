@@ -70,6 +70,21 @@ def test_bq4_cohort_is_the_planted_one(run, fig):
     assert curve[0]["cph_rel"] < curve[-1]["cph_rel"] and curve[0]["aht_rel"] > curve[-1]["aht_rel"]
 
 
+def test_bq4_sensitivity_is_consistent_with_the_main_rule(fig):
+    """The 90 % / 110 % row of the sensitivity table is the BQ4 answer; looser thresholds never do worse."""
+    b = fig["bq4"]
+    rows = {(r["cph_share"], r["aht_share"]): r for r in b["sensitivity"]}
+    base = rows[(analysis.BQ4_CPH_SHARE, analysis.BQ4_AHT_SHARE)]
+    assert base["hires_reaching_in_period"] == b["reached_in_period"]
+    assert base["hires_sustaining_to_end"] == sum(m["reached_through_end_from_week"] is not None for m in b["members"])
+    ordered = [rows[k] for k in sorted(rows)]                      # loosest first
+    reach = [r["hires_reaching_in_period"] for r in ordered]
+    assert reach == sorted(reach, reverse=True)                    # stricter rule: fewer hires get there
+    firsts = [r["median_first_week"] for r in ordered]
+    seen = [f for f in firsts if f is not None]
+    assert seen == sorted(seen) and firsts[: len(seen)] == seen    # a stricter rule is never reached sooner
+
+
 def test_bq5_defects_are_located(run, fig):
     b, start = fig["bq5"], C.PERIODS["published"]["start"]
     day = lambda n: str(start + timedelta(days=n))

@@ -12,7 +12,7 @@
 | BQ1 | How does productivity evolve by agent, team and week? | Stable. Company CPH 6.58 (IPH 6.78, Productive Time 86.1 %); without the new hires and the day with a missing export, weekly CPH stays within 6.59–6.73. Team differences come from the channel mix, not from performance |
 | BQ2 | Who meets the CPH, AHT, CSAT and QA targets, and for how long? | Boreal meets CPH and AHT in all 13 weeks. Delta is off QA in 8 of 13 weeks (75.1 vs 83.8 for the rest) and off CSAT in 6 of 13. Cedar's CPH is off in 7 weeks because the team CPH target ignores its mix of voice and blended agents. 17–20 agents per KPI were off target for ≥ 2 consecutive weeks, and low CSAT is concentrated in a few agents per team |
 | BQ3 | Do the fastest agents sacrifice quality? | Moderately, yes. Slower handle time goes with higher CSAT (Spearman 0.40) and higher QA relative to the team (0.28). The faster half scores ~82 % CSAT vs ~89 % for the slower half |
-| BQ4 | How many weeks until a new hire reaches 90 % of peer CPH and ≤ 110 % of peer AHT? | About 9 weeks for the median new hire, the first week it meets both conditions. By the end of the period 2 of 5 sustain both (from weeks 2 and 8), 1 more met them in a single week, and the 2 blended hires had not |
+| BQ4 | How many weeks until a new hire reaches 90 % of peer CPH and ≤ 110 % of peer AHT? | About 9 weeks for the median new hire, the first week it meets both conditions. By the end of the period 2 of 5 sustain both (from weeks 2 and 8), 1 more met them in a single week, and the 2 blended hires had not. The weeks depend on the thresholds: 4–5 weeks at 80 % / 120 % to 85 % / 115 %, not reached at 95 % / 105 % (see BQ4) |
 | BQ5 | How much would KPIs change if data problems were ignored? | Identity gaps are small (0.27 % of interactions), but export defects are not: totals rows would double AHT (466 s → 935 s), a re-exported file inflates that day's CPH by 48 %, and matching names as typed would lose 18 % of CSAT responses and QA evaluations |
 
 ## BQ1 · Productivity by agent, team and ISO week
@@ -107,6 +107,18 @@ Cohort (P4): five agents hired on 2026-07-27 (three voice, two blended), followe
 | Manuel Silva (E1055) | Delta · blended | 3–4 | — | 0 | — | 81 % / 115 % |
 
 **Answer.** About nine weeks for the median new hire. Its AHT is within 110 % of peers in week 6 and again in week 9 (112 % and 111 % in weeks 7–8), and its CPH reaches 90 % of peers in week 7 but dips to 89 % in week 8; week 9 is the first in which both conditions hold. This is consistent with the 6–8 week convergence of handle time planted in the generator. Individual ramps vary: two voice hires sustain both conditions by the end of the period, and the two blended hires, who learn two channels, are not there yet after nine weeks.
+
+**Sensitivity to the thresholds.** The 90 % / 110 % rule is a policy choice, not a measured fact: a margin below the peer median (by definition half of the peers are below the median) with a symmetric 10 % allowance on handle time. A real client would set its own. The table shows how the answer moves with the rule (`figures.json`, `bq4.sensitivity`; same cohort and peers):
+
+| CPH ≥ … of peers · AHT ≤ … of peers | Median new hire: first week meeting both | Hires meeting both in the period | Hires still meeting both in the last week |
+|---|---|---|---|
+| 80 % · 120 % | 4 | 5 of 5 | 5 of 5 |
+| 85 % · 115 % | 5 | 5 of 5 | 4 of 5 |
+| **90 % · 110 % (this analysis)** | **9** | **3 of 5** | **2 of 5** |
+| 95 % · 105 % | not reached | 2 of 5 | 2 of 5 |
+| 100 % · 100 % | not reached | 2 of 5 | 1 of 5 |
+
+The answer is not stable: it is 4–5 weeks under a looser rule and 9 weeks under this one. The jump happens because, in weeks 4–8, the median new hire is always just short on one of the two conditions at 90 % / 110 % (CPH 87–89 % of peers in weeks 4–6 and 8; AHT 112 % and 111 % in weeks 7–8), while the looser rules are met from week 4 or 5 (AHT within 115 % from week 5). Read "about nine weeks" as "about nine weeks under a strict 90 % / 110 % standard"; the shape of the curve (CPH climbing from 65 % to 93 %, AHT falling from 158 % to 104 %) is the more robust finding.
 
 **Caveat.** Peer groups are small (3–7 agents), so one weak peer moves the bar. Ember's voice peers include two agents off target all quarter (E1043, E1046), which is why Diana Ortiz clears it from week 2. For decisions, also check the skill target (`targets` tab), and use a longer horizon than one quarter for the blended hires.
 

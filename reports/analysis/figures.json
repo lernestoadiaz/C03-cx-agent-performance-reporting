@@ -1101,7 +1101,54 @@
     "aht_rel": 1.044
    }
   ],
-  "reached_in_period": 3
+  "reached_in_period": 3,
+  "sensitivity": [
+   {
+    "cph_share": 0.8,
+    "aht_share": 1.2,
+    "median_first_week": 4,
+    "median_sustained_from_week": 4,
+    "hires": 5,
+    "hires_reaching_in_period": 5,
+    "hires_sustaining_to_end": 5
+   },
+   {
+    "cph_share": 0.85,
+    "aht_share": 1.15,
+    "median_first_week": 5,
+    "median_sustained_from_week": 5,
+    "hires": 5,
+    "hires_reaching_in_period": 5,
+    "hires_sustaining_to_end": 4
+   },
+   {
+    "cph_share": 0.9,
+    "aht_share": 1.1,
+    "median_first_week": 9,
+    "median_sustained_from_week": 9,
+    "hires": 5,
+    "hires_reaching_in_period": 3,
+    "hires_sustaining_to_end": 2
+   },
+   {
+    "cph_share": 0.95,
+    "aht_share": 1.05,
+    "median_first_week": null,
+    "median_sustained_from_week": null,
+    "hires": 5,
+    "hires_reaching_in_period": 2,
+    "hires_sustaining_to_end": 2
+   },
+   {
+    "cph_share": 1.0,
+    "aht_share": 1.0,
+    "median_first_week": null,
+    "median_sustained_from_week": null,
+    "hires": 5,
+    "hires_reaching_in_period": 2,
+    "hires_sustaining_to_end": 1
+   }
+  ]
  },
  "bq5": {
   "interactions_without_identity": {

@@ -32,6 +32,7 @@ EXPORT_WEEKLY = ROOT / "tests" / "apps_script" / "export_weekly.mjs"
 
 BQ3_MIN_CALLS, BQ3_MIN_EVALS = 200, 4          # spec §1.1 BQ3
 BQ4_CPH_SHARE, BQ4_AHT_SHARE = 0.90, 1.10      # spec §1.1 BQ4 (D-C03-17)
+BQ4_SENSITIVITY = [(0.80, 1.20), (0.85, 1.15), (0.90, 1.10), (0.95, 1.05), (1.00, 1.00)]   # thresholds are a policy choice
 TARGET_KPIS = ["cph", "aht_sec", "csat_pct", "qa_score"]
 STATUSES = ["On target", "Near", "Off target", "No data", "No target"]
 
@@ -283,6 +284,24 @@ def bq3(ad: pd.DataFrame) -> dict:
 
 # ---------------------------------------------------------------- BQ4 · new hire ramp (peers = same team and skill)
 
+def ramp_outcome(c: pd.DataFrame, cph_share: float, aht_share: float) -> dict:
+    """Result of the BQ4 rule for one pair of thresholds: the median new hire and each hire."""
+    cur = c.groupby("tenure_week")[["cph_rel", "aht_rel"]].median()
+    ok = (cur["cph_rel"] >= cph_share) & (cur["aht_rel"] <= aht_share)
+    weeks = list(ok.index)
+    first = next((w for w in weeks if ok[w]), None)
+    sustained_median = next((w for w in weeks if ok.loc[w:].all()), None)
+    reached = sustained = 0
+    for _, g in c.sort_values("tenure_week").groupby("employee_id"):
+        hit = g[(g["cph_rel"] >= cph_share) & (g["aht_rel"] <= aht_share)]["tenure_week"].tolist()
+        wk = g["tenure_week"].tolist()
+        reached += bool(hit)
+        sustained += any(all(x in hit for x in wk if h <= x) for h in hit)
+    return {"cph_share": cph_share, "aht_share": aht_share, "median_first_week": first,
+            "median_sustained_from_week": sustained_median, "hires": int(c["employee_id"].nunique()),
+            "hires_reaching_in_period": int(reached), "hires_sustaining_to_end": int(sustained)}
+
+
 def bq4(ad: pd.DataFrame, con) -> dict:
     emp = con.sql("SELECT employee_id, hire_date::VARCHAR AS hire_date FROM dim_employee").df()
     start = ad["date"].min()
@@ -320,7 +339,8 @@ def bq4(ad: pd.DataFrame, con) -> dict:
     return {"cohort_hire_date": cohort_date, "cohort_size": len(cohort), "rule": {"cph_share": BQ4_CPH_SHARE,
             "aht_share": BQ4_AHT_SHARE, "peers": "same team and skill, same ISO week, cohort excluded"},
             "members": members, "curve_median": frame_records(curve, 3),
-            "reached_in_period": sum(m["first_week_reached"] is not None for m in members)}
+            "reached_in_period": sum(m["first_week_reached"] is not None for m in members),
+            "sensitivity": [ramp_outcome(c, cs, a) for cs, a in BQ4_SENSITIVITY]}
 
 
 # ---------------------------------------------------------------- BQ5 · KPIs with and without the data fixes
